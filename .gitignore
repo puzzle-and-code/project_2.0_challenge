@@ -1,0 +1,49 @@
+# OS
+.DS_Store
+
+# Local notes, not part of the repository
+documentation/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+appsettings.*.local.json
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+coverage/
+
+# .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+.vs/
+*.nupkg
+*.snupkg
+project.lock.json
+TestResults/
+
+# IDE
+.idea/
+.vscode/
+*.swp
